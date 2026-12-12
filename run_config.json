@@ -1,0 +1,72 @@
+{
+  "mode": "full",
+  "started_utc": "2026-12-10T11:37:01Z",
+  "finished_utc": "2026-12-10T12:31:27Z",
+  "config": {
+    "seed": 20251210,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "Java"
+    ],
+    "years": [
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "total_target": 3000,
+    "min_stars": 10,
+    "per_page": 100,
+    "max_results_per_query": 1000,
+    "pool_multiplier": 3.0,
+    "min_days_per_group": 30,
+    "max_retries": 6,
+    "seconds_between_requests_with_token": 2.2,
+    "seconds_between_requests_without_token": 6.5,
+    "api_base": "https://api.github.com/search/repositories",
+    "api_version": "2022-11-28"
+  },
+  "languages": [
+    "Python",
+    "JavaScript",
+    "Java"
+  ],
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "quotas": {
+    "Python|2020": 167,
+    "Python|2021": 167,
+    "Python|2022": 167,
+    "Python|2023": 167,
+    "Python|2024": 166,
+    "Python|2025": 166,
+    "JavaScript|2020": 167,
+    "JavaScript|2021": 167,
+    "JavaScript|2022": 167,
+    "JavaScript|2023": 167,
+    "JavaScript|2024": 166,
+    "JavaScript|2025": 166,
+    "Java|2020": 167,
+    "Java|2021": 167,
+    "Java|2022": 167,
+    "Java|2023": 167,
+    "Java|2024": 166,
+    "Java|2025": 166
+  },
+  "query_template": "language:<LANG> created:2000-01-01T00:00:00Z..2000-01-01T23:59:59Z stars:>=10 fork:false archived:false is:public",
+  "authenticated": true,
+  "requests_made": 721,
+  "cache_hits": 0,
+  "python": "3.11.1 (tags/v3.11.1:a7a450f, Dec  6 2022, 19:58:39) [MSC v.1934 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "requests_version": "2.28.2"
+}

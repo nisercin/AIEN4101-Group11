@@ -1,0 +1,16 @@
+{
+  "seed": 20251210,
+  "languages": ["Python", "JavaScript", "Java"],
+  "years": [2020, 2021, 2022, 2023, 2024, 2025],
+  "total_target": 3000,
+  "min_stars": 10,
+  "per_page": 100,
+  "max_results_per_query": 1000,
+  "pool_multiplier": 3.0,
+  "min_days_per_group": 30,
+  "max_retries": 6,
+  "seconds_between_requests_with_token": 2.2,
+  "seconds_between_requests_without_token": 6.5,
+  "api_base": "https://api.github.com/search/repositories",
+  "api_version": "2022-11-28"
+}

@@ -1,0 +1,51 @@
+{
+  "hashes_verified": 721,
+  "requests": 721,
+  "queries": 558,
+  "reported": 37549,
+  "retrieved": 37541,
+  "rejected": {
+    "total": 154,
+    "language": 154
+  },
+  "pool": 37387,
+  "selected": 3000,
+  "duplicates_after_filter": 0,
+  "discrepancies": [
+    [
+      "language:Python created:2025-08-26T00:00:00Z..2025-08-26T23:59:59Z stars:>=10 fork:false archived:false is:public",
+      133,
+      132
+    ],
+    [
+      "language:Python created:2025-07-19T00:00:00Z..2025-07-19T23:59:59Z stars:>=10 fork:false archived:false is:public",
+      109,
+      105
+    ],
+    [
+      "language:Python created:2025-06-22T00:00:00Z..2025-06-22T23:59:59Z stars:>=10 fork:false archived:false is:public",
+      149,
+      147
+    ],
+    [
+      "language:Java created:2025-08-25T00:00:00Z..2025-08-25T23:59:59Z stars:>=10 fork:false archived:false is:public",
+      12,
+      11
+    ]
+  ],
+  "verification_mode": "Offline; network prohibited; historical files unchanged",
+  "query_warnings": 4,
+  "quality": {
+    "description_blank": 621,
+    "topics_blank": 1922,
+    "license_blank": 1375,
+    "zero_size": 14,
+    "license_NOASSERTION": 138
+  },
+  "unique_owners": 2876,
+  "revised_collector_tests": {
+    "snapshot_overwrite_blocked": true,
+    "incomplete_response_retried": true,
+    "retry_responses_preserved": true
+  }
+}

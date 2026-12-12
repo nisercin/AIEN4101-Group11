@@ -1,0 +1,18 @@
+column,type_or_unit,meaning,role
+id,integer,Repository identifier,Audit; deduplication
+owner_id,integer,Public owner identifier,Grouped split only
+full_name,text,Owner/repository name,Provenance only
+url,text,Repository HTML URL,Provenance only
+language,category,Primary language,Feature
+created_at,UTC timestamp,Creation time,Age derivation
+pushed_at,UTC timestamp,Last push time,Activity recency
+size,"integer, KB",GitHub reported size,Feature
+stargazers_count,integer,Current stars,Target
+forks_count,integer,Current forks,Extended model feature
+description,text,Repository description,Length and missingness
+topics,text/list,Semicolon-separated topics,Topic count
+license,category,SPDX identifier or blank,Licence feature
+has_wiki,boolean,Wiki enabled,Feature
+archived,boolean,Archived status,Eligibility
+fork,boolean,Fork status,Eligibility
+collected_at,UTC timestamp,Request timestamp,Snapshot provenance; age reference
