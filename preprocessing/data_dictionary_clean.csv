@@ -1,0 +1,18 @@
+field,type_or_unit,role,definition
+id,integer,Audit,"Unique repository key, never a predictor"
+owner_id,integer,Grouping,Owner key for splitting only
+language,category,Base,"Primary language, one-hot within training folds"
+size,integer KB,Descriptive,"Original repository size, use log_size for modelling"
+forks_count,integer,Association,"Raw fork count, use log_forks in the extended model"
+stargazers_count,integer,Outcome,"Current stars, original evaluation scale"
+age_days,days,Base,Seconds from creation to collection divided by 86400
+days_since_push,days,Base,Seconds since the last push at collection divided by 86400
+creation_year,integer,RQ1 only,UTC year of creation for the language by year chart
+description_missing,binary,Base,"1 if description is absent, otherwise 0"
+description_length,characters,Base,"Length of the original description, 0 if absent"
+topic_count,integer,Base,"Count of listed topics, 0 for an empty list"
+license_category,category,Base,"SPDX code or NOT_DETECTED, one-hot within folds"
+has_wiki,binary,Base,"1 for enabled wiki, otherwise 0"
+log_size,float,Base,Natural log of 1 plus size in KB
+log_forks,float,Extended only,Natural log of 1 plus fork count
+log_stars,float,Model target,Natural log of 1 plus current stars
